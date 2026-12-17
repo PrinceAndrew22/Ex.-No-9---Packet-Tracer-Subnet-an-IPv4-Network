@@ -20,6 +20,9 @@ ________________________________________
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________<br>
 # Network Topology Diagram
+<img width="1912" height="1150" alt="image" src="https://github.com/user-attachments/assets/f66d06b2-232e-4f63-a423-9d99e1a51b50" />
+
+
 (Insert your Packet Tracer screenshot showing CustomerRouter → LAN-A Switch → PC-A, CustomerRouter → LAN-B Switch → PC-B, and ISP side with Router, Switch, Workstation, Server, and Serial link.)<br>
 ________________________________________<br>
 # Addressing Table
@@ -93,6 +96,10 @@ ________________________________________<br>
 •	Save: copy running-config startup-config<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
+<img width="1912" height="1150" alt="image" src="https://github.com/user-attachments/assets/715477fc-d247-42fa-84a4-efb9349312ca" />
+<img width="1912" height="1150" alt="image" src="https://github.com/user-attachments/assets/376d50cc-7ad4-4253-89e8-9480594fc41f" />
+
+
 •	show ip interface brief on CustomerRouter<br>
 •	show ip route<br>
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
